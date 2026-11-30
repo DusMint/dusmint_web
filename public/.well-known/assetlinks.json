@@ -13,9 +13,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.dusmint.partner",
+      "package_name": "com.dusmint.vendor",
       "sha256_cert_fingerprints": [
-        "28:1A:C2:5E:7B:3F:89:01:4A:BC:DE:F0:12:34:56:78:9A:BC:DE:F0:12:34:56:78:9A:BC:DE:F0:12:34:56:78"
+        "07:69:CB:92:4A:0E:D9:2D:B0:19:68:A1:76:25:36:1E:39:87:E6:E9:50:E3:52:24:25:5D:32:87:0A:37:22:07"
       ]
     }
   }
