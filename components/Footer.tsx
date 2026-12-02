@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   IconMapPin,
   IconPhone,
@@ -28,10 +29,13 @@ export default function Footer({ language, onOpenVendorModal }: FooterProps) {
           {/* Brand Info */}
           <div className={styles.brandCol}>
             <div className={styles.brandLogo}>
-              <span className={styles.brandTitle}>
-                dus<span className={styles.brandMint}>mint</span>
-                <span className={styles.brandDomain}>.com</span>
-              </span>
+              <Image
+                src="/images/dusmint-logo-white.png"
+                alt="Dusmint"
+                width={144}
+                height={42}
+                style={{ height: 36, width: "auto", objectFit: "contain" }}
+              />
             </div>
             <p className={styles.brandDesc}>
               {isHi
