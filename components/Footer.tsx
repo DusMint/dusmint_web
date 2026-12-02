@@ -32,9 +32,9 @@ export default function Footer({ language, onOpenVendorModal }: FooterProps) {
               <Image
                 src="/images/dusmint-logo-white.png"
                 alt="Dusmint"
-                width={144}
-                height={42}
-                style={{ height: 36, width: "auto", objectFit: "contain" }}
+                width={250}
+                height={72}
+                style={{ height: 68, width: "auto", objectFit: "contain" }}
               />
             </div>
             <p className={styles.brandDesc}>

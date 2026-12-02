@@ -30,9 +30,9 @@ export default function Navbar({
         <Image
           src="/images/dusmint-logo.png"
           alt="Dusmint"
-          width={132}
-          height={38}
-          style={{ height: 34, width: "auto", objectFit: "contain" }}
+          width={220}
+          height={64}
+          style={{ height: 60, width: "auto", objectFit: "contain" }}
           priority
         />
       </Link>

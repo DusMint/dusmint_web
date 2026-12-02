@@ -118,10 +118,11 @@ export default function Hero({
           {/* App Store & Google Play Badges Row */}
           <div className={styles.storeBadgesRow}>
             {/* Google Play Button */}
-            <button
-              type="button"
+            <a
+              href="https://play.google.com/store/apps/details?id=com.dusmint.customer&pcampaignid=web_share"
+              target="_blank"
+              rel="noopener noreferrer"
               className={styles.storeBadgeImgBtn}
-              onClick={onExploreAppClick}
               aria-label="Get it on Google Play"
             >
               <Image
@@ -132,7 +133,7 @@ export default function Hero({
                 className={styles.badgeImg}
                 priority
               />
-            </button>
+            </a>
 
             {/* Apple App Store Button */}
             <button
@@ -157,13 +158,14 @@ export default function Hero({
             <span className={styles.merchantPartnerLabel}>
               {isHi ? "दुकान है आपकी?" : "Own a store:"}
             </span>
-            <button
-              type="button"
+            <a
+              href="https://play.google.com/store/apps/details?id=com.dusmint.vendor&pcampaignid=web_share"
+              target="_blank"
+              rel="noopener noreferrer"
               className={styles.merchantPartnerGreenBtn}
-              onClick={onPartnerClick}
             >
               <span>{isHi ? "पार्टनर बनें" : "Become a partner"}</span>
-            </button>
+            </a>
           </div>
         </div>
       </div>
