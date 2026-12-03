@@ -29,6 +29,12 @@
   align-items: center;
 }
 
+.footerLogoImg {
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+}
+
 .brandTitle {
   font-family: var(--font-heading);
   font-size: 1.75rem;
@@ -211,6 +217,10 @@
 
   .brandDesc {
     max-width: 100%;
+  }
+
+  .footerLogoImg {
+    height: 42px;
   }
 
   .bottomBar {

@@ -32,7 +32,7 @@ export default function Navbar({
           alt="Dusmint"
           width={220}
           height={64}
-          style={{ height: 60, width: "auto", objectFit: "contain" }}
+          className={styles.headerLogoImg}
           priority
         />
       </Link>

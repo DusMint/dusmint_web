@@ -22,7 +22,21 @@
   gap: 10px;
   text-decoration: none;
   cursor: pointer;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.75);
   transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.headerLogoImg {
+  height: 46px;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
 .headerLogo:hover {
@@ -209,6 +223,11 @@
   .headerLogo {
     display: inline-flex !important;
     gap: 8px;
+    padding: 4px 11px;
+  }
+
+  .headerLogoImg {
+    height: 32px;
   }
 
   .headerLeafIcon {

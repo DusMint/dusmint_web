@@ -34,7 +34,7 @@ export default function Footer({ language, onOpenVendorModal }: FooterProps) {
                 alt="Dusmint"
                 width={250}
                 height={72}
-                style={{ height: 68, width: "auto", objectFit: "contain" }}
+                className={styles.footerLogoImg}
               />
             </div>
             <p className={styles.brandDesc}>
